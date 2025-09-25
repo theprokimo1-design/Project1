@@ -1,0 +1,1119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 7000px;
+}
+.icons-header{
+    font-size: 23px;
+    color: white;
+    text-align: center;
+    margin-top: 17px;
+    margin-left: 25px;
+    float: left;
+}
+.header-input{
+    position: relative;
+}
+.header-input input{
+    width: 250px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    position: absolute;
+    float: left;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.header-icons{
+    position: absolute;
+    margin-top: 23px;
+    margin-left: 33px;
+
+}
+.header{
+    position: relative;
+    width: 100%;
+    height: 60px;
+    background-color: rgba(128, 128, 128, 0.7 );
+    position: fixed;
+    top: 0;
+    z-index: 20;
+}
+.li-header{
+    position: relative;
+    list-style: none;
+    float: left;
+    margin-right: 30px;
+    margin-top: 20px;
+}
+.header-p{
+    width: 50px;
+    height: 4px;
+    background-color: rgb(54, 54, 54);
+}
+
+.header-ul{
+    position: relative;
+    float: right;
+    margin-right: 30px;
+}
+.header  li a{
+    color: white;
+}
+.li7{
+    position: relative;
+}
+.sub-title-blog{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: rgb(189, 188, 188);
+    border-radius: 10px;
+    top: 25px;
+    padding: 5px 10px;
+    visibility: hidden;
+}
+.sub-title-blog-li{ 
+    text-transform: capitalize;
+    margin: 20px 0px;
+    list-style: none;
+    color: 394867;
+}
+.li7:hover .sub-title-blog{
+    visibility: visible;
+}
+.section1{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 0, 0);
+    background: url(../images/Books/photo-1481627834876-b7833e8f5570.jpg) no-repeat  center;
+    background-size: cover;
+    position: relative;
+    text-align: center;
+}
+.overlay-section1{
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.content-section1{
+ position: absolute;
+ width: 80%;
+
+ top: 50%;
+ left: 50%;
+
+ transform: translate(-50% , -50%);
+ color: white;
+}
+.h2-section1{
+    text-transform: uppercase;
+    font-size: 60px;
+}
+.p-section1{
+    font-size: 20px;
+    margin: 15px 0px;
+    color: rgb(136, 136, 136);
+}
+.btn-section1{
+    padding: 16px 15px;
+    border: none;
+    border-radius: 15px;
+    text-transform: capitalize;
+    font-size: 18px;
+
+}
+.btn2{
+    margin-left: 10px;
+    background-color:  526D82;
+    color: rgb(209, 209, 209);
+}
+.btn-section1:hover{
+    opacity: 0.3;
+    
+}
+.li-header::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    bottom:0 ;
+    left: 0;
+    background-color:rgb(0, 74, 124);
+    opacity: 1;
+    top: 20px;
+}
+
+.li-header:hover::after{
+   width: 100%;
+    height: 2px;
+    opacity: 1;
+    transition: 0.5s;
+    z-index: 21;  
+}
+
+/* /////////////////////////////////////////////////////////////// */
+
+.section2{
+    text-align: center; 
+    width: 100%;
+    height: 100vh; 
+    background-color:E5E1DA;
+    
+}
+.welcome-title{
+    padding-top: 70px;
+    font-size: 40px;
+    text-transform: capitalize;
+    color: 394867;
+}
+.line-welcome-title{
+    width: 90px;
+    height: 4px;
+    background-color: rgb(132, 132, 148);
+    margin: auto;
+    margin-top: 10px;
+}
+.welcome-container{
+    width: 80%;
+    margin: auto;
+}
+.parent-welcome{
+ width: 100% ;
+ overflow: auto;
+ margin-top: 200px;
+}
+.welcome-divs{
+    color: 394867;
+}
+.welcome-divs-p{
+    color: rgb(80, 87, 122);
+}
+.divs{
+    width: 350px;
+    height: 225px;
+    border: 2px solid rgb(64, 66, 88);
+    border-radius: 10px;
+    float: left;
+    position: relative;
+    z-index: 2;
+   
+}
+.div2{
+    margin: 0px 80px;
+}
+.div1{
+    margin-left: 15px;
+}
+.divs i{
+    margin-top: 25px;
+    color: grey;
+    font-size: 30px;
+}
+.divs h2,a{
+    text-transform: capitalize;
+   
+    text-decoration: none;
+}
+.divs h2{
+  margin-top: 25px;
+}
+.divs p{
+    text-transform: capitalize;
+    margin-top: 25px;
+}
+.divs a{
+    color: 415F9D;
+}
+.links{
+    margin-top: 25px;
+}
+.divs:hover h2 {
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+.divs:hover p{
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+.divs:hover a{
+    color: rgb(69, 52, 230);
+    transition: 0.3s;
+
+} 
+.divs::after{
+    position: absolute;
+    content: "";
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color:rgb(64, 104, 130);
+
+    opacity: 1;    
+}
+.divs:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    z-index: -1;  
+}
+.divs:hover .divs-i1{
+    color: rgb(66, 125, 157);
+}
+/* ///////////////////////////////////////////////////////////////// */
+
+.featured{
+    width: 100%;
+    height: 150vh;
+    background-color: F1F0E8;
+   
+}
+.featured-title{
+    padding-top: 70px;
+    font-size: 40px;
+    text-transform: capitalize;
+    text-align: center;
+    color: 394867;
+}
+.featured-tilte-line{
+    width: 100px;
+    height: 4px;
+    background-color: rgb(184, 184, 184);
+    margin: auto;
+    margin-top: 15px;
+}
+.featured-divs-container{
+    width: 70%;
+    margin: auto;
+}
+.featured-divs-parent{
+    overflow: auto;
+    margin-top: 100px;
+}
+.featured-divs{
+    width: 300px;
+    height: 400px;
+    float: left;
+    text-align: center;
+    position: relative;
+
+}
+.featured-div1{
+    margin-left: 70px;
+    background: url(../images/Books/k.jpg) ;
+    background-size: cover;
+}
+.featured-div2{
+    margin: 0px 30px;
+    background: url(../images/Books/9789778280180.jpg) ;
+    background-size: cover;
+}
+.featured-div3{
+    background: url(../images/Books/R\ \(6\).jpg) center;
+    background-size: cover;
+}
+.featured-div4{
+    margin-left: 70px;
+    margin-top: 30px;
+    background: url(../images/Books/205649963.jpg) ;
+    background-size: cover;
+    
+}
+.featured-div5{
+    margin: 0px 30px;
+    margin-top: 30px;
+    background: url(../images/Books/153037.jpeg) ;
+    background-size: cover;
+ 
+}
+.featured-div6{
+    margin-top: 30px;
+    background: url(../images/Books/p.webp) ;
+    background-size: cover;
+
+}
+.featured-divs-overlay{
+ position: absolute;
+
+ top: 0;
+ left: 0;
+
+ width: 100%;
+ height: 100%;
+ background-color: rgba(0, 0, 0, 0.7);
+ 
+
+  visibility: hidden; 
+}
+.featured-divs:hover .featured-divs-overlay{
+    visibility: visible;
+} 
+.featured-divs h2{
+ visibility: hidden;
+ font-size: 35px;
+ margin-top: 60px;
+ text-transform: capitalize;
+}
+.featured-divs:hover h2{
+    visibility: visible;
+    color: rgb(190, 188, 188);
+}
+.featured-divs-p{
+    margin-top: 65px;
+    font-size: 30px;
+    color: rgb(184, 184, 184);
+    
+}
+.featured-divs-p1 , .featured-divs-p4 , .featured-divs-p5 , .featured-divs-p6{
+     margin-top: 85px;
+     margin-bottom: 10px;
+} 
+.featured-divs-p2{
+
+} 
+.featured-divs-icons{  
+    font-size: 22px;
+    line-height: 100px; 
+    color: rgb(145, 143, 143);
+    background-color: white;  
+   line-height: 35px;
+   text-align: center;
+   padding-top: 5px;
+}
+.featured-divs a{   
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    width: 45px;
+    height: 30px;
+    margin: auto;
+    margin-top: 70px;
+    border-radius: 5px;
+}
+.featured-div1 a{
+    margin-top: 80px;
+}
+
+/* ////////////////////////////////////////////////////////////////////// */
+
+.offer{
+    width: 100%;
+    height: 100vh;
+   background-color: DDE6ED;
+    margin-top: 108px;
+    text-align: center;
+}
+.offer-title{
+    font-size: 40px;
+    text-transform: capitalize;
+   padding-top: 70px;
+   color: 394867;
+}
+.offer-title-line{
+    width: 100px;
+    height: 4px;
+    background-color: 526D82;
+    margin: auto;
+    margin-top: 15px;
+}
+.offer-container{
+    width: 80%;
+    margin: auto;
+}
+.offer-parent{
+    overflow: auto;
+    margin-top: 90px; 
+    
+}
+.offer-divs-titles{
+    text-transform: capitalize;
+}
+.offer-divs{
+    width: 310px;
+    height: 200px;
+    border: 1px solid rgb(82, 109, 130);
+    border-radius: 10px;
+    float: left;
+    padding: 25px 5px;
+    position: relative;
+    overflow: auto;
+    z-index: 2;
+   
+}
+.offer-divs-links i{
+    font-size: 30px; 
+    color:rgb(100, 130, 173) ;   
+}
+
+.div-icons{
+    float: left;
+    width: 20%;
+    height: 100%;
+    
+  
+} 
+ .offer-div-content{
+     float: left;
+    width: 80%;
+    height: 100%;
+    
+    text-align: left;
+}
+.offer-divs-p{
+    color:7FA1C3;
+}
+.offer-div1{
+    margin-left: 40px;
+}
+.offer-div2{
+    margin: 0px 130px;
+}
+.offer-div4{
+    margin-left: 40px;
+    margin-top: 50px;
+}
+.offer-div5{
+   margin: 50px 130px; 
+   
+}
+.offer-div6{
+   margin-top: 50px;
+}
+.offer-divs-p{
+    margin-top: 10px;
+}
+.offer-divs::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: 526D82;
+    opacity: 1;
+    
+}
+.offer-divs:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    z-index: -1;
+} 
+.offer-divs:hover .offer-divs-titles{
+    color: rgb(0, 51, 78);
+}
+.offer-divs:hover .offer-divs-p{
+    color: 212A3E;
+}
+.offer-divs:hover .offer-divs-links i {
+    color: DDE6ED;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////// */
+.choose{
+    width: 100%;
+    height: 100vh;
+    background-color: F8FAFC;
+}
+.choose-container{
+    width: 80%;
+    margin: auto;
+}
+.choose-parent{
+    padding-top: 200px ;
+    overflow: auto;
+}
+.choose-title{
+  font-size: 40px;
+  text-transform: capitalize;
+  color: 394867;
+}
+.choose-title-line{
+    width: 70px;
+    height: 4px;
+    background-color: 415F9D;
+    margin-top: 10px;
+}
+.choose-main-p{
+    margin-top: 40px;
+    color: rgb(201, 201, 201);
+}
+.choose-p{
+    margin-top: 50px;
+}
+.choose-p i{
+    color: 6482AD;
+}
+.choose-p2,.choose-p3,.choose-p4{
+    margin-top: 40px;
+}
+.choose-content{
+    width: 50%;
+    float: left;
+}
+.choose-div-img{
+    float: left;
+    margin-left: 240px;
+    width: 350px;
+    height: 400px;
+    background: url(../images/Books/0fc5a2217902913ccab299635bfefedb.jpg) no-repeat center ;
+    background-size: cover;
+    overflow: auto;
+    
+}
+.choose-ul{
+   
+ 
+   margin-top: 420px;
+   overflow: auto;
+
+}
+.choose-ul-li{
+    list-style: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: rgb(173, 173, 173);
+    float: left;
+   
+}
+.choose-ul-li1{
+  margin-left: 1020px;
+  background-color: 1A374D;
+}
+.choose-ul-li2{
+    margin: 0px 10px;
+}
+.choose-ul-li2:hover,.choose-ul-li3:hover {
+background-color: 1A374D;
+}
+/* /////////////////////////////////////////////////////////////////////////////// */
+
+.section6{
+    width: 100%;
+    height: 50vh;
+    background: url(../images/Books/ai-generated-a-book-with-open-pages-flying-in-the-air-surrounded-by-other-books-photo.jpg) center fixed;
+    background-size: cover; 
+}  
+.section6-overlay{
+    position: absolute;
+    width: 100%;
+    height: 50vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}  
+.section6-container{
+    width: 70%;
+    margin: auto;
+}
+.section6-parent{
+    overflow: auto;
+  
+}
+.section6-divs{
+    float: left;
+    margin-top: 150px;
+     text-align:center ;
+}
+.section6-div2{
+   margin: 150px 250px;
+}
+.section6-divs i{
+    font-size: 45px;
+    color: rgb(147, 147, 150);
+}
+.section6-div3{
+    margin-right: 250px;
+}
+.section6-divs p{
+  color: white;
+}
+.section6-number{
+    margin-top: 15px;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////// */
+
+.pricing{
+    width: 100%;
+    height: 100vh;
+    background-color: F1F0E8;
+    
+}
+.pricing-title{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 80px;
+    text-transform: capitalize;
+    color: 394867;
+   
+}
+.pricing-title-line{
+    width: 100px;
+    height: 4px;
+    background-color: rgb(129, 129, 129);
+    margin: auto;
+    margin-top: 15px;
+}
+.pricing-container{
+    width: 80%;
+    margin: auto;
+}
+.pricing-parent{
+    overflow: auto;
+    margin-top: 100px;
+    
+}
+.pricing-divs{
+    width: 350px;
+    height: 450px;
+    border: 1px solid rgb(35, 59, 110);
+    float: left;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    
+}
+.pricing-div1{
+    margin-left: 50px;
+}
+.pricing-div2{
+    margin: 0px 50px;
+}
+.pricing-divs-title{
+    margin-top: 30px;
+    font-size: 20px;
+    text-transform: capitalize;
+    text-align: center;
+ 
+    
+}
+.pricing-circles-divs{
+    width: 100px;
+    height: 100px;
+    border: 2px solid rgb(59, 58, 58);
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  
+}
+.pricing-circles-divs p{
+    margin-top: 10px;
+    text-transform: capitalize;
+     font-size: 30px;
+}
+.pricing-circles-divs p span{
+    font-size: 25px;
+}
+.pricing-divs-p1 ,.pricing-divs-p2 ,.pricing-divs-p3{
+    text-transform: capitalize;
+}
+.pricing-divs-p{
+    color: rgb(68, 68, 68);
+}
+.pricing-divs-p2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.pricing-divs-btn{
+    width: 170px;
+    height: 30px;
+    border-radius: 10px;
+}
+.pricing-divs-btn1{
+    margin-top: 50px;
+}
+.pricing-divs-btn2 , .pricing-divs-btn3{
+    margin-top: 30px;
+}
+.pricing-divs::after{
+    position: absolute;
+    content: "";
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgb(85, 136, 163);
+    opacity: 1;
+    
+}
+.pricing-divs:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.7s; 
+    
+    
+}
+.pricing-divs:hover .pricing-divs-title{
+    color: 005691;
+}
+.pricing-divs:hover .pricing-circles-divs{
+    border: 2px solid rgb(0, 86, 145);
+}
+.pricing-divs-btn{
+    border: 2px solid rgb(0, 86, 145);
+}
+/* //////////////////////////////////////////////////////////////////////////////////// */
+
+.section7{
+    width: 100%;
+    height: 50vh;
+    background: url(../images/Books/4-65.jpg) center fixed;
+    background-size: cover;
+    position: relative;
+}
+.section7-overlay{
+    position: absolute;
+    width: 100%;
+    height: 50vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.section7-container{
+    width: 80%;
+    margin: auto;
+}
+.section7-parent{
+    overflow: auto;
+}
+.section7-divs{
+    float: left;
+    margin-top: 150px;
+}
+.section7-div1{
+    margin-left: 100px;
+}
+.section7-div2{
+    margin-left: 100px;
+}
+.setion7-circle-div{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+   
+    float: left;
+    margin-right: 20px;
+}
+.setion7-circle-div1{
+    background: url(../images/Books/young-confident-woman-with-blond-curly-hair-cross-arms-chest-look-determined-smiling-selfassured-standing-white-background-copy-space.jpg) center;
+    background-size: cover;
+}
+.setion7-circle-div2{
+    background: url(../images/Books/portrait-handsome-young-man.jpg) center;
+    background-size: cover;    
+}
+.section7-divs-name{ 
+    font-size: 30px;
+    color: white;
+    text-transform: capitalize;
+    margin-top: 15px;
+}
+.section7-divs-job{
+     font-size: 20px;
+    color: 6096B4;
+    text-transform: capitalize;
+}
+.section7-divs-p{
+text-transform: capitalize;
+color: CDCDCD;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+.team{
+    width: 100%;
+    height: 100vh;
+    background-color: F8FAFC;
+}
+.team-title{
+    font-size: 40px;
+    text-transform: capitalize;
+    text-align: center;
+    color: 394867;
+    padding-top: 80px;
+}
+.team-title-line{
+    width: 90px;
+    height: 4px;
+    background-color: grey;  
+    margin: auto;
+    margin-top: 15px;
+}
+.team-container{
+    width: 80%;
+    margin: auto;
+}
+.team-parent{
+    overflow: auto;
+}
+.team-div2{
+  margin: 0px 5%;
+}
+.team-divs{
+    position: relative;
+    width: 30%;
+    height: 350px;
+    background-color: rgb(168, 166, 166);
+    border-radius: 10px;
+    float: left;
+    margin-top: 100px;
+}
+.team-div-img{
+    position: relative;
+    width: 80%;
+    height: 60%;
+    margin: auto;
+    margin-top: 20px;
+}
+.team-div-img1{
+   background: url(../images/Books/portrait-handsome-smiling-hipster-businessman-model-wearing-casual-summer-white-clothes\ \(2\).jpg) center ;
+    background-size: cover; 
+}
+.team-div-img2{
+     background: url(../images/Books/young-curly-young-man-with-crossed-hands-isolated-white-wall.jpg) center ;
+     background-size: cover;  
+}
+.team-div-img3{
+     background: url(../images/Books/friendly-smiling-guy-looking-happy.jpg) center ;
+    background-size: cover;
+}
+.team-icons {
+    position: absolute;
+    width:100% ;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7); 
+    visibility: hidden; 
+} 
+.team-divs:hover .team-icons{
+    visibility: visible;
+}
+.team-icons a{
+    display: block;
+      width: 40px;
+      height: 40px;
+      background-color:rgb(57, 57, 216);
+      color: rgb(255, 255, 255);
+      margin-left: auto;
+}
+.team-icons a i{
+    line-height: 40px;
+    font-size: 17px;
+   
+}
+.team-icons a .i1 {
+    margin-left: 15px;
+}
+.team-icons a .i2{
+    margin-left: 13px;
+}
+.team-icons a .i3{
+    margin-left: 13px;
+}
+.team-divs-info{
+    text-align: center;
+}
+.team-person-name{
+    text-transform: capitalize;
+     margin-top: 20px;
+}
+.team-person-job{
+    text-transform: uppercase;
+    margin-top: 30px;
+}
+.team-divs::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: 27374D;
+    opacity: 0.5;
+    border-radius: 10px;
+}
+.team-divs:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    /* z-index: -1; */
+}
+.team-divs:hover .team-person-name{
+    color: white;
+}
+.team-divs:hover .team-person-job{
+    color: 005691;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////// */
+
+.recent{
+    width: 100%;
+    height: 100vh;
+    background-color: EEEEEE; 
+    
+}
+.recent-title{
+    font-size: 40px;
+    text-transform: capitalize;
+    text-align: center;
+    padding-top: 70px;
+    color: 394867;
+}
+.recent-title-line{
+    width: 90px;
+    height: 4px;
+    background-color: grey;
+    margin: auto;
+    margin-top: 15px;
+     
+}
+.recent-container{
+    width: 80%;
+    margin: auto;
+}
+.recent-parent{
+    overflow: auto;
+    margin-top: 80px;
+}
+.recent-divs{
+    width: 30%;
+    height: 500px;
+    border: 1px solid rgb(100, 130, 173);
+    border-radius: 10px;
+    float: left;
+    position: relative;
+    z-index: 2;
+}
+.recent-divs a{
+    color: 415F9D;
+}
+.recent-img{
+    width: 70%;
+    height: 250px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+} 
+.recent-img1{
+    background: url(../images/Books/q.jpg) center ;
+    background-size: cover; 
+}
+.recent-img2{
+   background: url(../images/Books/young-confident-woman-with-blond-curly-hair-cross-arms-chest-look-determined-smiling-selfassured-standing-white-background-copy-space.jpg) center ;
+   background-size: cover; 
+}
+.recent-img3{
+    background: url(../images/Books/portrait-handsome-smiling-model-sexy-stylish-man-dressed-turtleneck-sweater-trousers-fashion-hipster-male-posing-near-white-wall-studio-isolated.jpg) center ;
+    background-size: cover; 
+}
+.recent-div2{
+   margin: 0px 5%;
+}
+.recent-content{
+   
+    text-align: center;
+    margin-top: 25px;
+    
+} 
+.recent-content-icons{
+    word-spacing: 20px;
+    /* margin-top: 10px; */
+
+}
+.recent-content i{
+    color: 415F9D;
+    letter-spacing: 3px;
+}
+.recent-content h2 {
+    margin: 15px 0px 20px 0px;
+    font-size: 20px;
+    text-transform: capitalize;
+}  
+.recent-div-p{
+    margin-bottom: 30px;
+    color: grey;
+}
+.recent-divs::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0%;
+    top: 0;
+    left: 0;
+    background-color: rgb(182, 182, 182);
+    opacity: 0.5;
+}
+.recent-divs:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    z-index: -1;
+}
+.recent-divs:hover .recent-div-job{
+    color: white;
+}
+.recent-divs:hover .recent-div-p{
+    color: 394867;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////// */
+
+.last-section{
+    width: 100%;
+    height: 45vh;
+    background-color: 6482AD;
+    position: relative;
+}
+.last-section-photo{
+   
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    background: url(../images/Books/2785951.jpg) center;
+    background-size: cover;
+    margin: auto;
+}
+.last-section i{
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 50%;
+    color: white;
+    background-color: 415F9D;
+}
+.last-section-p{  
+    text-align: center;
+    margin: auto;
+    margin-top: 10px;
+    
+}
+.last-section .i1{
+    margin-left: 600px;
+}
+.last-section i:hover{
+    background-color: 203562;
+}
